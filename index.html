@@ -3,90 +3,106 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kangaroo Native · 原生 macOS 笔记</title>
-  <meta name="description" content="Kangaroo Native 是用 Swift 和 AppKit 构建的本地 Markdown 笔记应用。为 Apple 芯片 Mac 打造，在同一个工作空间里管理笔记、附件、日历和待办。">
+  <title>Kangaroo Native · 原生 macOS 笔记与待办</title>
+  <meta name="description" content="下载 Apple 芯片 Mac 专用的 Kangaroo Native。用 Swift 和 AppKit 编写，13.95 MB 的安装包，笔记、附件、待办和日历都在本地。">
   <link rel="canonical" href="https://jowisdom.github.io/Kangaroo-Mac/">
+  <link rel="alternate" hreflang="zh-CN" href="https://jowisdom.github.io/Kangaroo-Mac/">
+  <link rel="alternate" hreflang="en" href="https://jowisdom.github.io/Kangaroo-Mac/en/">
+  <link rel="alternate" hreflang="x-default" href="https://jowisdom.github.io/Kangaroo-Mac/">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2.0.233">
 </head>
-<body>
+<body id="top">
   <header class="wrap top">
     <a class="brand" href="#top"><img src="icon.png" alt="" width="37" height="37">Kangaroo Native</a>
     <nav aria-label="主导航">
+      <a href="#performance">性能</a>
       <a href="#features">功能</a>
-      <a href="#start">从源码运行</a>
-      <a class="repo" href="https://github.com/Jowisdom/Kangaroo-Mac">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="#download">下载</a>
+      <a class="repo" href="https://github.com/Jowisdom/Kangaroo-Mac">GitHub ↗</a>
+      <a class="language" lang="en" hreflang="en" href="en/"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>English</a>
     </nav>
   </header>
-
-  <main id="top">
+  <main>
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="platform">Kangaroo 的原生 macOS 版</p>
-          <h1>把笔记和资料<br>留在你的 Mac</h1>
-          <p class="description">打开一个本地文件夹就能开始写。用 Markdown 记录，把图片、PDF 和其他附件拖进笔记，再把待办排进日历。</p>
+          <p class="platform">macOS · Apple silicon · v2.0.233</p>
+          <h1>轻快的笔记，<br>原生的 Mac 体验</h1>
+          <p class="description">打开本地文件夹就能写。把附件拖进笔记，随手记下待办，再拖到日历上。Swift 和 AppKit 让这些操作都在 Mac 上原生完成。</p>
           <div class="actions">
-            <a class="primary" href="#start">从源码运行 <span aria-hidden="true">↓</span></a>
-            <a href="https://github.com/Jowisdom/Kangaroo-Mac/tree/native-mac">查看源码 <span aria-hidden="true">↗</span></a>
+            <a class="primary" href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.dmg"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载 DMG · 13.95 MB</a>
+            <a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.zip">下载 ZIP ↓</a>
           </div>
-          <p class="compatibility">Apple 芯片 · macOS 13 或更高版本</p>
+          <p class="compatibility">仅支持 Apple 芯片 · macOS 13 或更高版本<br>未经 Apple 公证，首次打开可能受阻。 <a href="#download">安装说明</a></p>
         </div>
         <figure class="hero-shot">
-          <a href="welcome.webp" aria-label="查看 Kangaroo Native 欢迎页原图">
-            <img src="welcome.webp" width="1800" height="1200" fetchpriority="high" alt="Kangaroo Native 的开始写作页，提供新建文档、打开文档和打开工作空间的入口。">
-          </a>
-          <figcaption>原生版欢迎页</figcaption>
+          <a class="screen" href="note-zh.webp" aria-label="放大查看 · 周末骑行笔记，左侧是本地文件夹，右侧是正文里的待办"><img src="note-zh.webp" width="1665" height="1110" fetchpriority=high alt="周末骑行笔记，左侧是本地文件夹，右侧是正文里的待办"></a>
         </figure>
       </div>
     </section>
-
+    <section id="performance" class="numbers" aria-label="性能实测">
+      <div class="wrap">
+        <dl>
+          <div><dt>DMG 安装包</dt><dd>13.95 <small>MB</small></dd><dd>比跨平台版的同架构 DMG 小约 90%</dd></div>
+          <div><dt>打开笔记后的内存占用</dt><dd>38.3 <small>MB</small></dd><dd>打开小型 Markdown 文件 5 秒后</dd></div>
+          <div><dt>热启动到显示笔记</dt><dd>0.60 <small>秒</small></dd><dd>从启动进程到笔记窗口可见</dd></div>
+        </dl>
+        <details>
+          <summary>查看测试条件与数据</summary>
+          <p>在配备 16 GB 内存的 M1 Pro 上运行 macOS 27.2.1。用 2.0.233 发行版的安全模式打开一份只有两行文字的 Markdown 测试笔记，使用独立的临时设置，跳过工作空间和草稿恢复。预热一次后取 5 次的中位数。</p>
+          <p>窗口显示耗时 0.55–0.65 秒。主进程物理内存占用采用 macOS 的 <code>ri_phys_footprint</code>，同期常驻内存（RSS）中位数为 114.5 MB。冷启动、恢复标签或加载大型附件时结果会有差异。</p>
+          <p>按十进制 MB 计算。原生版 DMG 为 13,948,715 字节，<a href="https://github.com/Jowisdom/Kangaroo/releases/tag/v2.0.164">跨平台版 2.0.164</a> 的 Apple 芯片 DMG 为 145,099,412 字节。仅比较下载体积。</p>
+        </details>
+      </div>
+    </section>
     <section id="features" class="wrap features" aria-labelledby="features-title">
-      <h2 id="features-title">写下想法，整理资料，安排下一步</h2>
+      <h2 id="features-title">笔记、资料和计划，放在一起</h2>
       <div class="feature-grid">
         <article>
           <p class="platform">本地工作空间</p>
-          <h3>笔记和附件一起保存</h3>
-          <p>工作空间就是磁盘上的文件夹。拖入的资料保存在 <code>.kangaroo</code> 文档包中，移动或备份整包时可以一起带走。原生视图支持 PDF、音视频和 Quick Look 预览。</p>
-          <a class="shot" href="attachments.webp" aria-label="查看原生版附件侧栏原图">
-            <img src="attachments.webp" width="1296" height="900" loading="lazy" alt="正文中的附件卡片和右侧附件清单。">
-          </a>
+          <h3>移动笔记时，附件一起走</h3>
+          <p>工作空间就是访达里的文件夹。拖入图片、PDF 或其他文件，正文和附件一起保存在 <code>.kangaroo</code> 文档包里。复制或备份整包，就能带走全部资料。</p>
+          <a class="shot" href="files-zh.webp" aria-label="放大查看 · 骑行资料的附件卡片和附件侧栏"><img src="files-zh.webp" width="1665" height="1110" loading=lazy alt="骑行资料的附件卡片和附件侧栏"></a>
         </article>
         <article>
           <p class="platform">日历、待办与日记</p>
-          <h3>写在笔记里，集中安排</h3>
-          <p>把任务写进任意笔记，再从待办侧栏拖进日历。双击日期旁的笔尖可打开当天日记。从日历也能回到任务原文，或用番茄钟专注一段时间。</p>
-          <a class="shot" href="calendar.webp" aria-label="查看原生版周历和待办侧栏原图">
-            <img src="calendar.webp" width="633" height="422" loading="lazy" alt="原生版深色周历，日期旁有日记入口，待办栏在右侧。">
-          </a>
+          <h3>随手写待办，在日历里安排</h3>
+          <p>在任意笔记里写下待办，再从侧栏拖到日历上。双击日期旁的笔尖，打开当天日记。需要专注时，启动番茄钟，做完再跳回任务原文。</p>
+          <a class="shot" href="calendar-zh.webp" aria-label="放大查看 · 周历中安排了骑行、读书和整理笔记，右侧是待办侧栏"><img src="calendar-zh.webp" width="1665" height="1110" loading=lazy alt="周历中安排了骑行、读书和整理笔记，右侧是待办侧栏"></a>
         </article>
       </div>
       <div class="native-details">
         <article>
-          <h3>Swift 与 AppKit 编辑器</h3>
-          <p>用 macOS 的文本控件处理输入、选区和快捷键。按 <kbd>⌘P</kbd> 打开笔记，按 <kbd>⌘F</kbd> 查找正文。</p>
+          <h3>原生编辑与预览</h3>
+          <p>Swift 与 AppKit 直接调用 macOS 文本控件，应用无需捆绑 Electron。按 <kbd>⌘P</kbd> 快速打开笔记，按 <kbd>⌘F</kbd> 查找正文。用 PDFKit、AVKit 和快速查看预览附件。</p>
         </article>
         <article>
-          <h3>打开已有的笔记</h3>
-          <p>可以继续使用 <code>.kangaroo</code> 文档，直接编辑 Markdown 文件，或把 TextBundle 导入为独立副本。也可以从文件菜单导入 v3.0 的部分设置。</p>
+          <h3>继续使用已有的笔记</h3>
+          <p>直接编辑 Markdown 和 <code>.kangaroo</code> 文档，或把 TextBundle 导入为独立副本。还可以从“文件”菜单导入 v3.0 的部分设置。</p>
         </article>
       </div>
     </section>
-
-    <section id="start" class="start" aria-labelledby="start-title">
+    <section id="download" class="start" aria-labelledby="download-title">
       <div class="wrap start-inner">
         <div>
-          <h2 id="start-title">从源码运行 2.0.233</h2>
-          <p>在 Apple 芯片 Mac 上安装 Swift 6.2 或更新的工具链。克隆仓库后，用 Swift Package Manager 启动应用。</p>
-          <p><a href="https://github.com/Jowisdom/Kangaroo-Mac/blob/native-mac/native-mac/README.md">构建、验证与迁移说明 ↗</a></p>
+          <h2 id="download-title">安装原生版 2.0.233</h2>
+          <p>适用于运行 macOS 13 或更高版本的 Apple 芯片 Mac。退出正在运行的原生版，打开 DMG，把 Kangaroo Native 拖进“应用程序”。ZIP 中是同一个应用。</p>
+          <div class="links"><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.dmg">DMG · 13.95 MB ↓</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.zip">ZIP · 13.48 MB ↓</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.sha256">SHA-256 ↓</a></div>
+          <p>此版本仅有临时签名，未经 Developer ID 签名或 Apple 公证。macOS 可能阻止首次打开。</p>
+          <a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/tag/v2.0.233">发布说明与校验方法 ↗</a>
         </div>
-        <pre aria-label="终端命令"><code>git clone https://github.com/Jowisdom/Kangaroo-Mac.git
+        <div id="start">
+          <h3>从源码运行</h3>
+          <p>使用 Swift 6.2 或更高版本的工具链，在终端运行以下命令。</p>
+          <pre aria-label="终端命令"><code>git clone --branch v2.0.233 https://github.com/Jowisdom/Kangaroo-Mac.git
 cd Kangaroo-Mac
 swift run --package-path native-mac KangarooNative</code></pre>
+          <a href="https://github.com/Jowisdom/Kangaroo-Mac/blob/native-mac/native-mac/README.md">构建、验证与迁移说明 ↗</a>
+        </div>
       </div>
     </section>
   </main>
-
   <footer class="wrap end">
     <a class="brand" href="#top"><img src="icon.png" alt="" width="28" height="28">Kangaroo Native</a>
     <div><a href="https://jowisdom.github.io/Kangaroo/">跨平台版</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/issues">反馈问题</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/blob/native-mac/LICENSE">MIT License</a></div>
