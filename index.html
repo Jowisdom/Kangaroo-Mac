@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kangaroo Native · 原生 macOS 笔记与待办</title>
-  <meta name="description" content="下载 Apple 芯片 Mac 专用的 Kangaroo Native。用 Swift 和 AppKit 编写，13.95 MB 的安装包，笔记、附件、待办和日历都在本地。">
+  <meta name="description" content="下载 Apple 芯片 Mac 专用的 Kangaroo Native。用 Swift 和 AppKit 编写，14.31 MB 的安装包，笔记、附件、待办和日历都在本地。">
   <link rel="canonical" href="https://jowisdom.github.io/Kangaroo-Mac/">
   <link rel="alternate" hreflang="zh-CN" href="https://jowisdom.github.io/Kangaroo-Mac/">
   <link rel="alternate" hreflang="en" href="https://jowisdom.github.io/Kangaroo-Mac/en/">
   <link rel="alternate" hreflang="x-default" href="https://jowisdom.github.io/Kangaroo-Mac/">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="style.css?v=2.0.233">
+  <link rel="stylesheet" href="style.css?v=4.0.0">
 </head>
 <body id="top">
   <header class="wrap top">
@@ -27,12 +27,12 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="platform">macOS · Apple silicon · v2.0.233</p>
+          <p class="platform">macOS · Apple silicon · v4.0.0</p>
           <h1>轻快的笔记，<br>原生的 Mac 体验</h1>
           <p class="description">打开本地文件夹就能写。把附件拖进笔记，随手记下待办，再拖到日历上。Swift 和 AppKit 让这些操作都在 Mac 上原生完成。</p>
           <div class="actions">
-            <a class="primary" href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.dmg"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载 DMG · 13.95 MB</a>
-            <a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.zip">下载 ZIP ↓</a>
+            <a class="primary" href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v4.0.0/Kangaroo-Native-4.0.0-mac-arm64.dmg"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载 DMG · 14.31 MB</a>
+            <a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v4.0.0/Kangaroo-Native-4.0.0-mac-arm64.zip">下载 ZIP ↓</a>
           </div>
           <p class="compatibility">仅支持 Apple 芯片 · macOS 13 或更高版本<br>未经 Apple 公证，首次打开可能受阻。 <a href="#download">安装说明</a></p>
         </div>
@@ -44,15 +44,15 @@
     <section id="performance" class="numbers" aria-label="性能实测">
       <div class="wrap">
         <dl>
-          <div><dt>DMG 安装包</dt><dd>13.95 <small>MB</small></dd><dd>比跨平台版的同架构 DMG 小约 90%</dd></div>
-          <div><dt>打开笔记后的内存占用</dt><dd>38.3 <small>MB</small></dd><dd>打开小型 Markdown 文件 5 秒后</dd></div>
-          <div><dt>热启动到显示笔记</dt><dd>0.60 <small>秒</small></dd><dd>从启动进程到笔记窗口可见</dd></div>
+          <div><dt>DMG 安装包</dt><dd>14.31 <small>MB</small></dd><dd>比跨平台版的同架构 DMG 小约 90%</dd></div>
+          <div><dt>打开笔记后的内存占用</dt><dd>39.1 <small>MB</small></dd><dd>打开小型 Markdown 文件 5 秒后</dd></div>
+          <div><dt>热启动到显示笔记</dt><dd>0.48 <small>秒</small></dd><dd>从启动进程到笔记窗口可见</dd></div>
         </dl>
         <details>
           <summary>查看测试条件与数据</summary>
-          <p>在配备 16 GB 内存的 M1 Pro 上运行 macOS 27.2.1。用 2.0.233 发行版的安全模式打开一份只有两行文字的 Markdown 测试笔记，使用独立的临时设置，跳过工作空间和草稿恢复。预热一次后取 5 次的中位数。</p>
-          <p>窗口显示耗时 0.55–0.65 秒。主进程物理内存占用采用 macOS 的 <code>ri_phys_footprint</code>，同期常驻内存（RSS）中位数为 114.5 MB。冷启动、恢复标签或加载大型附件时结果会有差异。</p>
-          <p>按十进制 MB 计算。原生版 DMG 为 13,948,715 字节，<a href="https://github.com/Jowisdom/Kangaroo/releases/tag/v2.0.164">跨平台版 2.0.164</a> 的 Apple 芯片 DMG 为 145,099,412 字节。仅比较下载体积。</p>
+          <p>在配备 16 GB 内存的 M1 Pro 上运行 macOS 27.2.1。用 4.0.0 发行版的安全模式打开一份只有两行文字的 Markdown 测试笔记，使用独立的临时设置，跳过工作空间和草稿恢复。预热一次后取 5 次的中位数。</p>
+          <p>窗口显示耗时 0.47–0.55 秒。主进程物理内存占用采用 macOS 的 <code>ri_phys_footprint</code>，同期常驻内存（RSS）中位数为 114.8 MB。冷启动、恢复标签或加载大型附件时结果会有差异。</p>
+          <p>按十进制 MB 计算。原生版 DMG 为 14,307,257 字节，<a href="https://github.com/Jowisdom/Kangaroo/releases/tag/v2.0.164">跨平台版 2.0.164</a> 的 Apple 芯片 DMG 为 145,099,412 字节。仅比较下载体积。</p>
         </details>
       </div>
     </section>
@@ -86,16 +86,16 @@
     <section id="download" class="start" aria-labelledby="download-title">
       <div class="wrap start-inner">
         <div>
-          <h2 id="download-title">安装原生版 2.0.233</h2>
+          <h2 id="download-title">安装原生版 4.0.0</h2>
           <p>适用于运行 macOS 13 或更高版本的 Apple 芯片 Mac。退出正在运行的原生版，打开 DMG，把 Kangaroo Native 拖进“应用程序”。ZIP 中是同一个应用。</p>
-          <div class="links"><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.dmg">DMG · 13.95 MB ↓</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.zip">ZIP · 13.48 MB ↓</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.sha256">SHA-256 ↓</a></div>
+          <div class="links"><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v4.0.0/Kangaroo-Native-4.0.0-mac-arm64.dmg">DMG · 14.31 MB ↓</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v4.0.0/Kangaroo-Native-4.0.0-mac-arm64.zip">ZIP · 13.48 MB ↓</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v4.0.0/Kangaroo-Native-4.0.0-mac-arm64.sha256">SHA-256 ↓</a></div>
           <p>此版本仅有临时签名，未经 Developer ID 签名或 Apple 公证。macOS 可能阻止首次打开。</p>
-          <a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/tag/v2.0.233">发布说明与校验方法 ↗</a>
+          <a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/tag/v4.0.0">发布说明与校验方法 ↗</a>
         </div>
         <div id="start">
           <h3>从源码运行</h3>
           <p>使用 Swift 6.2 或更高版本的工具链，在终端运行以下命令。</p>
-          <pre aria-label="终端命令"><code>git clone --branch v2.0.233 https://github.com/Jowisdom/Kangaroo-Mac.git
+          <pre aria-label="终端命令"><code>git clone --branch v4.0.0 https://github.com/Jowisdom/Kangaroo-Mac.git
 cd Kangaroo-Mac
 swift run --package-path native-mac KangarooNative</code></pre>
           <a href="https://github.com/Jowisdom/Kangaroo-Mac/blob/native-mac/native-mac/README.md">构建、验证与迁移说明 ↗</a>

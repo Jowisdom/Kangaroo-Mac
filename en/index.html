@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kangaroo Native · Local notes and tasks for Mac</title>
-  <meta name="description" content="Download Kangaroo Native for Apple silicon. A 13.95 MB Mac app built with Swift and AppKit for local Markdown notes, attachments, tasks and daily planning.">
+  <meta name="description" content="Download Kangaroo Native for Apple silicon. A 14.31 MB Mac app built with Swift and AppKit for local Markdown notes, attachments, tasks and daily planning.">
   <link rel="canonical" href="https://jowisdom.github.io/Kangaroo-Mac/en/">
   <link rel="alternate" hreflang="zh-CN" href="https://jowisdom.github.io/Kangaroo-Mac/">
   <link rel="alternate" hreflang="en" href="https://jowisdom.github.io/Kangaroo-Mac/en/">
   <link rel="alternate" hreflang="x-default" href="https://jowisdom.github.io/Kangaroo-Mac/">
   <link rel="icon" href="../icon.png">
-  <link rel="stylesheet" href="../style.css?v=2.0.233">
+  <link rel="stylesheet" href="../style.css?v=4.0.0">
 </head>
 <body id="top">
   <header class="wrap top">
@@ -27,12 +27,12 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="platform">macOS · Apple silicon · v2.0.233</p>
+          <p class="platform">macOS · Apple silicon · v4.0.0</p>
           <h1>Local notes.<br>Native to Mac.</h1>
           <p class="description">Open a folder and start writing. Drop files into a note, jot down tasks and drag them onto your calendar. Built with Swift and AppKit.</p>
           <div class="actions">
-            <a class="primary" href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.dmg"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download DMG · 13.95 MB</a>
-            <a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.zip">Get ZIP ↓</a>
+            <a class="primary" href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v4.0.0/Kangaroo-Native-4.0.0-mac-arm64.dmg"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download DMG · 14.31 MB</a>
+            <a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v4.0.0/Kangaroo-Native-4.0.0-mac-arm64.zip">Get ZIP ↓</a>
           </div>
           <p class="compatibility">Apple silicon only · macOS 13 or later<br>Not notarized by Apple. macOS may block first launch. <a href="#download">Install guide</a></p>
         </div>
@@ -44,15 +44,15 @@
     <section id="performance" class="numbers" aria-label="Performance measurements">
       <div class="wrap">
         <dl>
-          <div><dt>DMG download</dt><dd>13.95 <small>MB</small></dd><dd>About 90% smaller than the cross-platform DMG</dd></div>
-          <div><dt>Memory footprint</dt><dd>38.3 <small>MB</small></dd><dd>5 seconds after opening a small Markdown file</dd></div>
-          <div><dt>Warm launch</dt><dd>0.60 <small>s</small></dd><dd>From process start to a visible note window</dd></div>
+          <div><dt>DMG download</dt><dd>14.31 <small>MB</small></dd><dd>About 90% smaller than the cross-platform DMG</dd></div>
+          <div><dt>Memory footprint</dt><dd>39.1 <small>MB</small></dd><dd>5 seconds after opening a small Markdown file</dd></div>
+          <div><dt>Warm launch</dt><dd>0.48 <small>s</small></dd><dd>From process start to a visible note window</dd></div>
         </dl>
         <details>
           <summary>How we measured</summary>
-          <p>Tested on an M1 Pro with 16 GB RAM and macOS 27.2.1. The 2.0.233 release opened a short Markdown note in Safe Mode with isolated settings and no workspace or draft restoration. We ran one warm-up and took the median of five subsequent runs.</p>
-          <p>The window appeared in 0.55–0.65 seconds. Memory uses the macOS process metric <code>ri_phys_footprint</code>. Median resident memory (RSS) was 114.5 MB. Cold launches, restored tabs and larger attachments can change these results.</p>
-          <p>Sizes use decimal MB. The native DMG is 13,948,715 bytes. The <a href="https://github.com/Jowisdom/Kangaroo/releases/tag/v2.0.164">cross-platform 2.0.164</a> DMG for Apple silicon is 145,099,412 bytes. The comparison covers download size only.</p>
+          <p>Tested on an M1 Pro with 16 GB RAM and macOS 27.2.1. The 4.0.0 release opened a short Markdown note in Safe Mode with isolated settings and no workspace or draft restoration. We ran one warm-up and took the median of five subsequent runs.</p>
+          <p>The window appeared in 0.47–0.55 seconds. Memory uses the macOS process metric <code>ri_phys_footprint</code>. Median resident memory (RSS) was 114.8 MB. Cold launches, restored tabs and larger attachments can change these results.</p>
+          <p>Sizes use decimal MB. The native DMG is 14,307,257 bytes. The <a href="https://github.com/Jowisdom/Kangaroo/releases/tag/v2.0.164">cross-platform 2.0.164</a> DMG for Apple silicon is 145,099,412 bytes. The comparison covers download size only.</p>
         </details>
       </div>
     </section>
@@ -86,16 +86,16 @@
     <section id="download" class="start" aria-labelledby="download-title">
       <div class="wrap start-inner">
         <div>
-          <h2 id="download-title">Install Kangaroo Native 2.0.233</h2>
+          <h2 id="download-title">Install Kangaroo Native 4.0.0</h2>
           <p>For Apple silicon Macs with macOS 13 or later. Quit any running copy of Kangaroo Native, open the DMG and drag the app to Applications. The ZIP contains the same app.</p>
-          <div class="links"><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.dmg">DMG · 13.95 MB ↓</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.zip">ZIP · 13.48 MB ↓</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v2.0.233/Kangaroo-Native-2.0.233-mac-arm64.sha256">SHA-256 ↓</a></div>
+          <div class="links"><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v4.0.0/Kangaroo-Native-4.0.0-mac-arm64.dmg">DMG · 14.31 MB ↓</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v4.0.0/Kangaroo-Native-4.0.0-mac-arm64.zip">ZIP · 13.48 MB ↓</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/download/v4.0.0/Kangaroo-Native-4.0.0-mac-arm64.sha256">SHA-256 ↓</a></div>
           <p>This build uses an ad hoc signature. It has no Developer ID signature or Apple notarization. macOS may block the first launch.</p>
-          <a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/tag/v2.0.233">Release notes and verification ↗</a>
+          <a href="https://github.com/Jowisdom/Kangaroo-Mac/releases/tag/v4.0.0">Release notes and verification ↗</a>
         </div>
         <div id="start">
           <h3>Run from source</h3>
           <p>With Swift 6.2 or later installed, run these commands in Terminal.</p>
-          <pre aria-label="Terminal commands"><code>git clone --branch v2.0.233 https://github.com/Jowisdom/Kangaroo-Mac.git
+          <pre aria-label="Terminal commands"><code>git clone --branch v4.0.0 https://github.com/Jowisdom/Kangaroo-Mac.git
 cd Kangaroo-Mac
 swift run --package-path native-mac KangarooNative</code></pre>
           <a href="https://github.com/Jowisdom/Kangaroo-Mac/blob/native-mac/native-mac/README.md">Build and migration guide (Chinese) ↗</a>
