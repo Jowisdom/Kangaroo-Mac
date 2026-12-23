@@ -1,0 +1,104 @@
+/* Shared chrome tokens follow the active app theme; sage has its own light palette. */
+:root {
+    --top-bg: var(--sidebar-bg-start);
+    --top-header-bg: var(--sidebar-bg-start);
+    --top-tabs-bg: var(--inactive-tab-bg-start);
+    --top-active-bg: var(--editor-bg-start);
+    --top-text: var(--text);
+    --top-secondary: var(--text-soft);
+    --top-accent: var(--accent);
+    --top-hover: var(--menu-hover);
+    --top-border: var(--button-border);
+}
+:root[data-theme="light-luoxiaohei"] {
+    --top-bg: #F8FAF6; --top-header-bg: #F3F6EF; --top-tabs-bg: #F0F3EC;
+    --top-active-bg: #FEFFFC; --top-text: #29332B; --top-secondary: #76806D;
+    --top-accent: #809A5C; --top-hover: #E4EBD8; --top-border: #E3E8DE;
+}
+body:not(.is-macos), body.is-macos { padding-top: 0; }
+.app-titlebar {
+    height: 46px; flex: 0 0 46px; display: flex; align-items: center;
+    padding-left: 14px; box-sizing: border-box; position: relative; z-index: 7000;
+    background: var(--top-bg); color: var(--top-text); border-bottom: 1px solid var(--top-border);
+    -webkit-app-region: drag; user-select: none;
+}
+.app-brand { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; margin-right: 22px; font-size: 14px; font-weight: 650; }
+.app-brand img { width: 20px; height: 20px; object-fit: contain; }
+.app-titlebar-space { -webkit-app-region: drag; flex: 1; min-width: 32px; align-self: stretch; }
+#app-menu-bar { position: static; height: 100%; flex: 0 0 auto; align-items: center; padding: 0; gap: 2px; background: transparent; backdrop-filter: none; }
+#app-menu-bar .app-menu-group { height: 30px; -webkit-app-region: no-drag; }
+#app-menu-bar .app-menu-button { font-size: 13px !important; font-weight: 500 !important; padding: 0 12px !important; border-radius: 6px !important; color: var(--top-text) !important; }
+#app-menu-bar .app-menu-button:is(:hover,:focus-visible), #app-menu-bar .active > .app-menu-button { background: var(--top-hover) !important; }
+#app-menu-bar .app-menu-dropdown { top: 35px; max-height: calc(100vh - 56px); border-radius: 8px; border-color: var(--top-border); background: var(--top-bg); box-shadow: 0 8px 24px #0002; padding: 5px; min-width: 240px; }
+#app-menu-bar .app-menu-item { font-size: 13px; padding: 7px 10px; color: var(--top-text) !important; border-radius: 4px !important; display: flex; align-items: center; justify-content: space-between; gap: 20px; white-space: nowrap; }
+#app-menu-bar .app-menu-item::after { content: attr(data-shortcut); color: var(--top-secondary); font-size: 12px; }
+#app-menu-bar .app-menu-item:is(:hover,:focus-visible):not(:disabled) { background: var(--top-hover) !important; }
+#app-menu-bar .app-menu-item:disabled { opacity: .4; }
+#app-menu-bar .app-menu-separator { background: var(--top-border); }
+.window-controls { display: flex; height: 100%; flex: 0 0 auto; -webkit-app-region: no-drag; }
+.window-controls button { display: grid; place-items: center; width: 46px; height: 100%; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: transparent; color: var(--top-text); transform: none; }
+.window-controls button:hover { background: var(--top-hover); }
+.window-controls #window-close:hover { background: #c42b1c; color: white; }
+.window-controls svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1; }
+.window-controls .restore-shape, .window-maximized .window-controls .maximize-shape { display: none; }
+.window-maximized .window-controls .restore-shape { display: block; }
+:is(#app-titlebar, .tab-strip, .workspace-root, #sidebar-detail-header) :is(button,[role="tab"]):focus-visible { outline: 2px solid var(--top-accent); outline-offset: -2px; }
+body .main-content-drag-region, body .tab-strip-drag-region { display: none; }
+body.is-macos .app-titlebar { padding-left: 84px; }
+body.is-macos .window-controls { display: none; }
+body.is-macos :is(#sidebar,#right-sidebar) { margin-top: 0; height: 100%; }
+body.is-macos :is(#sidebar-resizer,#right-sidebar-resizer) { top: 0; height: 100%; }
+body.is-macos #right-sidebar-resizer::after { display: none; }
+body :is(#sidebar,#right-sidebar) { border-top: 0; }
+/* Headers remain inside their existing flex columns, so resize/collapse needs no mirrored widths. */
+body :is(.workspace-root,#sidebar-detail-header), body.is-macos :is(.workspace-root,#sidebar-detail-header) {
+    height: 40px; min-height: 40px; box-sizing: border-box; flex-shrink: 0;
+    background: var(--top-header-bg); color: var(--top-text); border-bottom: 1px solid var(--top-border);
+    padding: 4px 10px;
+}
+body .workspace-root-header, body #sidebar-detail-header .timeline-panel-header-main { height: 31px; min-height: 0; align-items: center; }
+body :is(.workspace-root-title,#right-sidebar-title) { font-size: 13px; line-height: 20px; font-weight: 600; color: var(--top-text); }
+body .workspace-root-actions { gap: 2px; }
+body :is(.workspace-root-action,#sidebar-detail-header .todo-header-button) { width: 28px; height: 28px; padding: 0; border-radius: 6px; border: 0; background: transparent; color: var(--top-secondary); box-shadow: none; }
+body :is(.workspace-root-action,#sidebar-detail-header .todo-header-button) i { font-size: 16px; }
+body :is(.workspace-root-action,#sidebar-detail-header .todo-header-button):hover { background: var(--top-hover); color: var(--top-text); transform: none; }
+body .tab-strip, body.is-macos #editor-shell .tab-strip {
+    height: 40px; min-height: 40px; box-sizing: border-box; padding: 5px 6px 0; gap: 4px;
+    align-items: flex-end; background: var(--top-tabs-bg); border-bottom: 1px solid var(--top-border);
+    -webkit-app-region: no-drag;
+}
+body .tab-strip::after, body .tab-strip::before { display: none; }
+body .editor-tabs { flex: 0 1 auto; max-width: calc(100% - 36px); align-items: flex-end; gap: 2px; overflow-y: hidden; -webkit-app-region: no-drag; }
+body .tab-strip .editor-tab {
+    height: 34px; min-height: 34px; flex: 0 1 220px; width: 220px; max-width: 240px; min-width: 132px;
+    padding: 0 10px 0 14px; gap: 10px; margin: 0; border: 0; border-radius: 6px 6px 0 0;
+    background: transparent; color: var(--top-secondary); box-shadow: none; cursor: default; font-family: inherit;
+}
+body .tab-strip .editor-tab:hover { background: var(--top-hover); color: var(--top-text); }
+#editor-tabs .editor-tab.active {
+    background: var(--top-active-bg); color: var(--top-text);
+    box-shadow: inset 0 -2px 0 var(--top-accent);
+}
+#editor-tabs .editor-tab::after, body .tab-strip :is(.editor-tab-curve,.editor-tab-surface) { display: none; }
+#editor-tabs .editor-tab.active:not(.drag-over-left):not(.drag-over-right)::before { display: none; }
+body .tab-strip .editor-tab-label { font-size: 14px; line-height: 20px; font-weight: 400; flex: 1; }
+body .tab-strip .editor-tab.active .editor-tab-label { font-weight: 500; }
+.editor-tab-icon { width: 17px; height: 17px; flex: 0 0 17px; color: var(--top-secondary); }
+body .tab-strip .editor-tab-close { display: grid; place-items: center; flex: 0 0 24px; width: 24px; height: 24px; padding: 0; margin: 0; border: 0; border-radius: 4px; font-size: 17px; line-height: 1; color: var(--top-secondary); background: transparent; box-shadow: none; opacity: 1; }
+body .tab-strip .editor-tab-close:hover { opacity: 1; background: var(--top-hover); transform: none; }
+body .tab-strip .editor-tab-close svg { width: 12px; height: 12px; pointer-events: none; }
+body .tab-strip-actions { flex: 0 0 28px; height: 34px; margin: 0; padding: 0; }
+#tab-add-button { width: 28px; height: 28px; border: 0; border-radius: 6px; background: transparent; color: var(--top-secondary); font-size: 22px; font-weight: 400; box-shadow: none; }
+#tab-add-button:hover { background: var(--top-hover); }
+body .editor-shell-body { border-top: 0; }
+@media (max-width: 720px) {
+    .app-brand { margin-right: 8px; }
+    .app-brand span { display: none; }
+    #app-menu-bar .app-menu-button { padding: 0 9px !important; }
+    .app-titlebar-space { min-width: 16px; }
+}
+
+body #editor-shell { border-top: 0; }
+
+body .workspace-root { overflow-x: auto; scrollbar-width: none; }
+body .workspace-root-header { min-width: 186px; }

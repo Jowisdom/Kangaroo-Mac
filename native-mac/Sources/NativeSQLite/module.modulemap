@@ -1,0 +1,5 @@
+module NativeSQLite [system] {
+  header "shim.h"
+  link "sqlite3"
+  export *
+}
