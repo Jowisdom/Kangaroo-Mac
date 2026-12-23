@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kangaroo Native · 原生 macOS 笔记</title>
+  <meta name="description" content="Kangaroo Native 是用 Swift 和 AppKit 构建的本地 Markdown 笔记应用。为 Apple 芯片 Mac 打造，在同一个工作空间里管理笔记、附件、日历和待办。">
+  <link rel="canonical" href="https://jowisdom.github.io/Kangaroo-Mac/">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="#top"><img src="icon.png" alt="" width="37" height="37">Kangaroo Native</a>
+    <nav aria-label="主导航">
+      <a href="#features">功能</a>
+      <a href="#start">从源码运行</a>
+      <a class="repo" href="https://github.com/Jowisdom/Kangaroo-Mac">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="platform">Kangaroo 的原生 macOS 版</p>
+          <h1>把笔记和资料<br>留在你的 Mac</h1>
+          <p class="description">打开一个本地文件夹就能开始写。用 Markdown 记录，把图片、PDF 和其他附件拖进笔记，再把待办排进日历。</p>
+          <div class="actions">
+            <a class="primary" href="#start">从源码运行 <span aria-hidden="true">↓</span></a>
+            <a href="https://github.com/Jowisdom/Kangaroo-Mac/tree/native-mac">查看源码 <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="compatibility">Apple 芯片 · macOS 13 或更高版本</p>
+        </div>
+        <figure class="hero-shot">
+          <a href="welcome.webp" aria-label="查看 Kangaroo Native 欢迎页原图">
+            <img src="welcome.webp" width="1800" height="1200" fetchpriority="high" alt="Kangaroo Native 的开始写作页，提供新建文档、打开文档和打开工作空间的入口。">
+          </a>
+          <figcaption>原生版欢迎页</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="features" class="wrap features" aria-labelledby="features-title">
+      <h2 id="features-title">写下想法，整理资料，安排下一步</h2>
+      <div class="feature-grid">
+        <article>
+          <p class="platform">本地工作空间</p>
+          <h3>笔记和附件一起保存</h3>
+          <p>工作空间就是磁盘上的文件夹。拖入的资料保存在 <code>.kangaroo</code> 文档包中，移动或备份整包时可以一起带走。原生视图支持 PDF、音视频和 Quick Look 预览。</p>
+          <a class="shot" href="attachments.webp" aria-label="查看原生版附件侧栏原图">
+            <img src="attachments.webp" width="1296" height="900" loading="lazy" alt="正文中的附件卡片和右侧附件清单。">
+          </a>
+        </article>
+        <article>
+          <p class="platform">日历、待办与日记</p>
+          <h3>写在笔记里，集中安排</h3>
+          <p>把任务写进任意笔记，再从待办侧栏拖进日历。双击日期旁的笔尖可打开当天日记。从日历也能回到任务原文，或用番茄钟专注一段时间。</p>
+          <a class="shot" href="calendar.webp" aria-label="查看原生版周历和待办侧栏原图">
+            <img src="calendar.webp" width="633" height="422" loading="lazy" alt="原生版深色周历，日期旁有日记入口，待办栏在右侧。">
+          </a>
+        </article>
+      </div>
+      <div class="native-details">
+        <article>
+          <h3>Swift 与 AppKit 编辑器</h3>
+          <p>用 macOS 的文本控件处理输入、选区和快捷键。按 <kbd>⌘P</kbd> 打开笔记，按 <kbd>⌘F</kbd> 查找正文。</p>
+        </article>
+        <article>
+          <h3>打开已有的笔记</h3>
+          <p>可以继续使用 <code>.kangaroo</code> 文档，直接编辑 Markdown 文件，或把 TextBundle 导入为独立副本。也可以从文件菜单导入 v3.0 的部分设置。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="start" class="start" aria-labelledby="start-title">
+      <div class="wrap start-inner">
+        <div>
+          <h2 id="start-title">从源码运行 2.0.233</h2>
+          <p>在 Apple 芯片 Mac 上安装 Swift 6.2 或更新的工具链。克隆仓库后，用 Swift Package Manager 启动应用。</p>
+          <p><a href="https://github.com/Jowisdom/Kangaroo-Mac/blob/native-mac/native-mac/README.md">构建、验证与迁移说明 ↗</a></p>
+        </div>
+        <pre aria-label="终端命令"><code>git clone https://github.com/Jowisdom/Kangaroo-Mac.git
+cd Kangaroo-Mac
+swift run --package-path native-mac KangarooNative</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap end">
+    <a class="brand" href="#top"><img src="icon.png" alt="" width="28" height="28">Kangaroo Native</a>
+    <div><a href="https://jowisdom.github.io/Kangaroo/">跨平台版</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/issues">反馈问题</a><a href="https://github.com/Jowisdom/Kangaroo-Mac/blob/native-mac/LICENSE">MIT License</a></div>
+  </footer>
+</body>
+</html>
