@@ -1,4 +1,4 @@
-# Kangaroo Native
+# Kangaroo Native 4.0.0
 
 面向 Apple 芯片 Mac 的本地 Markdown 笔记应用，使用 Swift 和 AppKit。笔记、图片和附件保存在自己的文件夹里，日记、日历和待办可以互相跳转。
 
@@ -18,4 +18,4 @@ swift run --package-path native-mac KangarooNative
 
 原生应用源码位于 `native-mac/`。仓库根目录的编辑器源码供兼容性对照检查使用。原生 Swift 构建和运行通过 Swift Package Manager 完成。
 
-公开源码来自原始开发分支 `codex/native-macos` 的 2.0.233 提交 `4ae9f2f8`。
+4.0.0 是原生版统一版本号后的首个正式版本。保留原生版应用标识符，延续已有偏好和草稿。
